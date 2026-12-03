@@ -4,7 +4,11 @@ Plugin para Blockbench 5 que genera cajas, esferas, cilindros, conos, pirámides
 
 ## Instalación y uso
 
-1. Abre **Plugins / Complementos → Cargar plugin desde archivo** y elige `easy_shapes.js`.
+1. Abre **Plugins / Complementos → Cargar plugin desde URL**, pega el siguiente enlace y confirma la instalación:
+
+   `https://raw.githubusercontent.com/Pavito-kun/Easy-Shapes/main/easy_shapes.js`
+
+   Si ya descargaste el archivo, también puedes elegir **Cargar plugin desde archivo** y seleccionar `easy_shapes.js`.
 2. Abre un proyecto de modelado en modo **Edición**. Si quieres insertar la forma en un grupo, selecciónalo.
 3. En **Herramientas → Easy Shapes: crear forma…**, elige la forma, sus dimensiones y la posición de su centro (X, Y, Z).
 4. Ajusta el detalle y comprueba la vista previa. Pulsa **Crear**. Puedes deshacer la creación completa con **Ctrl+Z** o **Cmd+Z**.
